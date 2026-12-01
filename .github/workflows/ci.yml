@@ -73,7 +73,7 @@ jobs:
           # (or anything that uploads the workspace) can read it. Nothing here uses git
           # after this step, so the credential has no reason to survive it.
           persist-credentials: false
-      - uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d # v10.0.1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           enable-cache: true
           # uv.lock is the single source of resolved versions, so a pyproject.toml edit
